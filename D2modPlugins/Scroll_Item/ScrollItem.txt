@@ -1,0 +1,89 @@
+************************************************
+ScrollItem.dll - For the D2Mod.dll system by SVR
+      Add new clue trough right click items
+           by Joel Falcou - 02/19/2004
+************************************************
+
+************************************************
+PURPOSE
+************************************************
+This plug-in creates a new pSpell usable on misc 
+item that display text clues as a text window. 
+Messages are driven by a custom stat whose value 
+is used to define the message displayed.
+
+Thanks to AFJ for its orignal method on pSpell editing :)
+
+************************************************
+INSTALL
+************************************************
+
+1/ Unzip mod to your D2Mod Mod folder. 
+2/ Add these lines to your D2Mod ini file if not already there.
+3/ Add/edit entries for your own stats.
+
+;------------------------------------------------
+
+[ScrollItem]
+
+; ScrollItem.ini
+; Ini file for ScrollItem mod - used by ScrollItem.dll
+; 
+; ScrollStatID is the ID of your message index stat in itemstatcost.txt
+; MsgFormat is the key string format in tbl files
+;
+; Example show a case where stat used is ID #359 and 
+; message string key are of the form scrollMsgxxxx.
+; If an item with stat 401 value set to 10 will display
+; string of key scrollMsg0010 
+;
+ScrollStatID = 359
+MsgFormat    = scrollMsg%0.4d
+
+;------------------------------------------------
+
+Add ScrollItem=ScrollItem.dll to the [D2MOD] section
+
+************************************************
+HOW TO USE IT
+************************************************
+Included also a small mod that show how to setup the txt to use clue correctly :
+misc.txt
+automagic.txt
+properties.txt
+itemtypes.txt
+itemstatcost.txt
+patchstring.tbl
+
+Now what's the principes :
+
+in itemstatcost.txt, we defined a new stat called item_scroll_stat. THis stat willhodl a value
+that will reperesent the index of the message to display. Now in properties.txt we created a properties called
+scroll-index that make us able to apply this stat onto item. For example, we made a new automagic entry for this
+properties and set it applciable onto our clue items. If you look at automagic.txt you'll see that we used :
+
+scroll-index 1 4
+
+That means that the clue item will be able to display message between index 1 and 4.
+Of course one cna use scroll-idnex 1 1 tohave an item displaying ALWAYS teh same message.
+
+Now for the strings, open up patchstring.tbl, you'll see some key labelled :
+scrollMsg0001,scrollMsg0002 up to scrollMsg0004. Those are the strings used by the clue item.
+The index set by scroll-index properties is actually the number after the scrollMsg part.
+
+Finally, the item we want to display messages are set to be useable and its pSpell entry is set to 12.
+
+So to adapt this plugin to your mod :
+-> add the stat and properties for scroll index.
+-> change the ScrollStatID parameters to match your stat ID
+-> create as much affix or automagic entry usign scroll-index
+-> fill up the tbl with the needed strings. If you chaneg the format, think
+to change the MsgFormat parameters too , it uses simple printf syntax.
+-> create any number of useable item with pSpell 12
+
+Some common error :
+-> not setting the item useable duh !
+-> setting compactsave to 1 :x
+-> forgetting to fill up tbl.
+
+

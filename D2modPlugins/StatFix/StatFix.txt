@@ -1,0 +1,41 @@
+StatFix.dll - For the D2Mod.dll system by SVR
+ - Customize the stamina bar to show your own stats
+
+Author - SVR 5/1/2004
+
+
+This mod fixes the cap on life,mana & stamina.
+
+It also includes StatBar which lets you display your own stats in the stamina bar.
+
+Install -
+
+Unzip mod to your D2Mod Mod folder.
+Add these lines to your D2Mod ini file if not already there.
+Add/edit entries for your own stats.
+
+;------------------------------------------------
+
+[StatBar]
+
+; StatBar.ini
+; Ini file for statbar mod - used by Statfix.dll
+;
+; BLUE		151
+; YELLOW	168
+; MAGENTA	155
+; GREEN		132
+; CYAN		162
+;
+; stat1 = statID,MaxStatID,loColor,normColor,hiColor,textIndex (in .tbl)
+; stat2 ... more stats
+
+stat1=8,9,5,132,162,4164
+
+
+;------------------------------------------------
+
+
+Add StatFix=StatFix.dll to the [D2MOD] section
+
+Thats it. Enjoy ;-)

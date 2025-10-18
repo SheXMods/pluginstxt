@@ -1,0 +1,6 @@
+*desc	LevelID	*eol
+Act 1 - Town	1	0
+Act 2 - Town	40	0
+Act 3 - Town	75	0
+Act 4 - Town	103	0
+Act 5 - Town	109	0

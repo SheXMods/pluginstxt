@@ -1,0 +1,1 @@
+*desc	*ID	SourceLvl	TargetLvl	stat1Item	val1Item	stat2Item	val2Item	stat3Item	val3Item	stat4Item	val4Item	stat1Char	val1Char	stat2Char	val2Char	stat3Char	val3Char	stat4Char	val4Char	*eol

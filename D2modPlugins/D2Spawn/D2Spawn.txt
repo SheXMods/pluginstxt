@@ -1,0 +1,1 @@
+*desc	IDx	hcIDxSU1	hcIDxSU2	amountSU	randMobs	hcIDxMob1	hcIDxMob2	amountMob	levelreq	ReqLevelID	*eol
