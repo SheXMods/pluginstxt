@@ -1,0 +1,4 @@
+hcIdx	*ItemEvent	Func	Param1	Param2	Param3	Calc1	Calc2	*Eol
+0	ITEMEVENT_Fear	0	0	0				0
+1	ITEMEVENT_OpenWound	0	2	4	8		200	0
+2	ITEMEVENT_Slow	0	50	75	90		750	0

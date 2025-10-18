@@ -1,0 +1,18 @@
+Eggsy  diablogpt666
+ — 
+04/11/2024 5:50 AM
+D2ModSystem 1.10F Plugin: CharmZone v1.0
+
+[D2MOD]
+D2ModCharmZone=D2ModCharmZone.dll
+
+; Specify these values in hex
+[CharmZone]
+;0
+leftBorder=0x00
+;16
+rightBorder=0x10 
+;12
+topBorder=0x0C
+;16
+bottomBorder=0x10

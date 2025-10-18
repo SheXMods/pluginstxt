@@ -1,0 +1,17 @@
+Id	*Name	*comment	Param1	Param2	Param3	Param4	Param5	Param6	Param7	Param8	Param9	Param10	eol
+1	Player Default Light Radius	Param 1 - Radius || Param 2 - Intensity || Param 3 - Red || Param 4 - Green || Param 5 - Blue	13	255	255	255	255						0
+2	Minion Leash	Param 1 - Minion Combat Leash || Param 2 - Minion Teleport Leash || Param 3 - Teleport Overlay	18	26	124								0
+3	Inventory Gold Limit	Param 1 - X + STATS_LEVEL	1000000										0
+4	Stash Gold Limit	Param 1 - UNIT_LEVEL <= Param1  ?  Multiplier = UNIT_LEVEL / Param2 + Param3 : Multiplier = UNIT_LEVEL / Param4 + Param5 || Param 6 - Multiplier * Param6	30	10	1	2	1	1000000					0
+5	Life Multiplier in Potions	Param 1 - Amazon || Param 2 - Sorceress || Param 3 - Necromancer || Param 4 - Paladin || Param 5 - Barbarian || Param 6 - Druid || Param 7 - Assassin	1	1	1	1	1	1	1				0
+6	Mana Multiplier in Potions	Param 1 - Amazon || Param 2 - Sorceress || Param 3 - Necromancer || Param 4 - Paladin || Param 5 - Barbarian || Param 6 - Druid || Param 7 - Assassin	1	1	1	1	1	1	1				0
+7	Hireling Resurrection Cost	Param 1 - Max Cost || Param 2 - Base Cost || Param 1 * UNIT_LEVEL * UNIT_LEVEL / 2	50000	15									0
+8	Charm Zone	Param 1 - Left Border || Param 2 - Right Border || Param 3 - Top Border || Param 4 - Bottom Border	0	10	4	10							0
+9	Block Chance	Param 1 - Max Value	50										0
+10	Attack Rate Formula 	STATS_TOHIT + Param 1 * ( STATS_DEXTERITY - Param 2) 	5	7									0
+11	Max Stack	Param 1 - Max Stack (Current Limit 511)	511										0
+12	A2Q1 Reward Skill Point	Normal - Param 1 || Nightmare - Param 2 || Hell - Param 3	1	1	1								0
+13	A3Q4 Reward Life	Normal - Param 1 || Nightmare - Param 2 || Hell - Param 3	20	20	20								0
+14	A5Q3 Reward Resistance	Normal - Param 1 || Nightmare - Param 2 || Hell - Param 3	10	10	10								0
+15	Auto Gold Pickup Distance	Param 1 - Distance (does not work in TOWN)	6										0
+16	Animated Items	Param 1 - Speed Param 2 - Quantity Display Param 3 - Quantity value pos	4	0	2								0

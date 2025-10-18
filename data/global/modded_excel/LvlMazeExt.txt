@@ -1,0 +1,58 @@
+*Level Name	lvlId	Addition1	Addition2	Addition3	Addition4	Addition5	Addition6	startPrest	check	extraRooms	*eol
+Den of Evil	8	cavePrev	caveDoE					53			0
+Cave Lvl 1	9	cavePrev	caveDown	caveColdCrow				53			0
+Underground Passage 1	10	cavePrev	caveDown	caveNext				53			0
+Hole Lvl 1	11	cavePrev	caveDown					53			0
+Pit Lvl 1	12	cavePrev	caveDown					53			0
+Crypt	18	cryptPrev	cryptBonebreak					109			0
+Mausoleum	19	cryptPrev	cryptChest					109			0
+Tower Cellar Lvl1	21	cryptPrev	cryptNext					109			0
+Tower Cellar Lvl2	22	cryptPrev	cryptNext					109			0
+Tower Cellar Lvl3	23	cryptPrev	cryptNext					109			0
+Tower Cellar Lvl4	24	cryptPrev	cryptNext					109			0
+Barracks special handled, no entrys here	28							168			0
+Jail Lvl 1	29	jailPrev	jailWaypoint	jailNext				206		2	0
+Jail Lvl 2	30	jailPrev	jailPitspawn	jailNext				206		2	0
+Jail Lvl 3	31	jailPrev	jailCath					206		2	0
+Catacombs Lvl1 	34	cataNext						258			0
+Catacombs Lvl2	35	cataNext	cataWaypoint					258			0
+Catacombs Lvl3	36	cataNext						258			0
+Sewers Lvl1	47							302		2	0
+Sewers Lvl2	48							302		2	0
+Sewers Lvl3	49							302		2	0
+Stony Tomb Level 1	55							414	 		0
+Halls of the Dead Level 1	56							414			0
+Halls of the Dead Level 2	57							414			0
+Claw Viper Temple Level 1	58							414			0
+Stony Tomb Level 2	59							414			0
+Halls of the Dead Level 3	60							414			0
+Claw Viper Temple Level 2	61							414			0
+Maggot Lair Level 1	62							482			0
+Maggot Lair Level 2	63							482			0
+Maggot Lair Level 3	64							482			0
+Ancient Tunnels	65							302			0
+Tal Rasha's Tomb 1	66							414			0
+Tal Rasha's Tomb 2	67							414			0
+Tal Rasha's Tomb 3	68							414			0
+Tal Rasha's Tomb 4	69							414			0
+Tal Rasha's Tomb 5	70							414			0
+Tal Rasha's Tomb 6	71							414			0
+Tal Rasha's Tomb 7	72							414			0
+Arcane Sanctuary	74							510			0
+Swampy Pit Level 1	86							665			0
+Swampy Pit Level 2	87							665			0
+Flayer Dungeon Level 1	88							665			0
+Flayer Dungeon Level 2	89							665			0
+Sewers Level 1	92							705			0
+Durance of Hate Level 1	100							754			0
+Durance of Hate Level 2	101							754			0
+River of Flame	107							837			0
+Crystalized Cavern Level 1	113							1003	1		0
+Cellar of Pity	114							1003	1		0
+Crystalized Cavern Level 2	115							1003	1		0
+Echo Chamber	116							1003	1		0
+Glacial Caves Level 1	118							1003	1		0
+Glacial Caves Level 2	119							1003	1		0
+The Worldstone Keep Level 1	128							1059			0
+The Worldstone Keep Level 2	129							1059			0
+The Worldstone Keep Level 3	130							1059			0

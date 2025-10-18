@@ -1,0 +1,2 @@
+hcIdx	Enabled	HirelingId	TwoHanded	ItemType1	ItemType2	ItemType3	ItemType4	ItemType5	ItemType6	ItemType7	ItemType8	ItemType9	ItemType10	eol
+0	1	338	1	3	37	33	34	2						0

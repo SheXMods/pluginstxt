@@ -1,0 +1,53 @@
+hcIdx	*comment	enabled	*eol
+0	Use Custom Panel UI	1	0
+1	Use Custom Skill per Levelup (charstats2)	1	0
+2	Use Custom TownID (enables towns.txt)	1	0
+3	0 = Vanilla (without d2gfex), 1 = D2GFEX	0	0
+4	Use Treasureclass 2 (enables treasureclassex2.txt, RuneDropList.txt, GlobalTCEx2Settings.txt)	1	0
+5	Use Extra MPQ dreamland.mpq/dreamlandpatch.mpq	1	0
+6	Use Anticheat	1	0
+7	Use extended packet table (disable for realm)	1	0
+8	1 = Use extended Save, if you want use plugy set 0 to disable extended save	1	0
+9	0 = Vanilla pSpell #1, 1 = dreamland pSpell #1	1	0
+10	0 = Vanilla pSpell #2, 1 = dreamland pSpell #2	1	0
+11	0 = Vanilla pSpell #3, 1 = dreamland pSpell #3 (not implemented yet)	0	0
+12	0 = Vanilla pSpell #4, 1 = dreamland pSpell #4 (not implemented yet)	0	0
+13	0 = Vanilla pSpell #5, 1 = dreamland pSpell #5 (not implemented yet)	0	0
+14	0 = Vanilla pSpell #6, 1 = dreamland pSpell #6	1	0
+15	0 = Vanilla pSpell #7, 1 = dreamland pSpell #7	1	0
+16	0 = Vanilla pSpell #8, 1 = dreamland pSpell #8	1	0
+17	0 = Vanilla pSpell #9, 1 = dreamland pSpell #9 (need verify bug fixes)	1	0
+18	0 = Vanilla pSpell #10, 1 = dreamland pSpell #10	1	0
+19	0 = Vanilla pSpell #11, 1 = dreamland pSpell #11	1	0
+20	0 = Vanilla ITEMEVENT_HitByMissile, 1 = dreamland ITEMEVENT_HitByMissile (currently bugged)	0	0
+21	0 = Vanilla ITEMEVENT_FreezeLength, 1 = dreamland ITEMEVENT_FreezeLength	1	0
+22	0 = Vanilla ITEMEVENT_Chill, 1 = dreamland ITEMEVENT_Chill (currently bugged)	0	0
+23	0 = Vanilla D2GAME_ITEMEVENT_4l, 1 = dreamland D2GAME_ITEMEVENT_4 (not implemented)	0	0
+24	0 = Vanilla ITEMEVENT_LifeTap, 1 = dreamland ITEMEVENT_LifeTap(need verfied bugged fixed)	1	0
+25	0 = Vanilla ITEMEVENT_Thorns, 1 = dreamland ITEMEVENT_Thorns	1	0
+26	0 = Vanilla ITEMEVENT_Knockback, 1 = dreamland ITEMEVENT_Knockback	1	0
+27	0 = Vanilla ITEMEVENT_Fear, 1 = dreamland ITEMEVENT_Fear	1	0
+28	0 = Vanilla ITEMEVENT_Blind, 1 = dreamland ITEMEVENT_Blind	1	0
+29	0 = Vanilla ITEMEVENT_LightDamage, 1 = dreamland ITEMEVENT_LightDamage	1	0
+30	0 = Vanilla ITEMEVENT_FireDamage, 1 = dreamland ITEMEVENT_FireDamage	1	0
+31	0 = Vanilla ITEMEVENT_ColdDamage, 1 = dreamland ITEMEVENT_ColdDamage	1	0
+32	0 = Vanilla ITEMEVENT_DamageTakenGoesToMana, 1 = dreamland ITEMEVENT_DamageTakenGoesToMana	1	0
+33	0 = Vanilla ITEMEVENT_Freeze, 1 = dreamland ITEMEVENT_Freeze	1	0
+34	0 = Vanilla ITEMEVENT_OpenWounds, 1 = dreamland ITEMEVENT_OpenWounds	1	0
+35	0 = Vanilla D2GAME_ITEMEVENT_16, 1 = dreamland D2GAME_ITEMEVENT_16 (not implemented)	0	0
+36	0 = Vanilla ITEMEVENT_LifeAfterDemonKill, 1 = dreamland ITEMEVENT_LifeAfterDemonKill	1	0
+37	0 = Vanilla ITEMEVENT_ManaAfterKill, 1 = dreamland ITEMEVENT_ManaAfterKill	1	0
+38	0 = Vanilla ITEMEVENT_Slow, 1 = dreamland ITEMEVENT_Slow	1	0
+39	0 = Vanilla ITEMEVENT_CTCOffensive, 1 = dreamland ITEMEVENT_CTCOffensive	1	0
+40	0 = Vanilla ITEMEVENT_CTCDefensive, 1 = dreamland ITEMEVENT_CTCDefensive	1	0
+41	0 = Vanilla D2GAME_ITEMEVENT_22, 1 = dreamland D2GAME_ITEMEVENT_22 (not implemented)	0	0
+42	0 = Vanilla D2GAME_ITEMEVENT_23, 1 = dreamland D2GAME_ITEMEVENT_23 (not implemented)	0	0
+43	0 = Vanilla D2GAME_ITEMEVENT_24, 1 = dreamland D2GAME_ITEMEVENT_24 (not implemented)	0	0
+44	0 = Vanilla D2GAME_ITEMEVENT_25, 1 = dreamland D2GAME_ITEMEVENT_25 (not implemented)	0	0
+45	0 = Vanilla D2GAME_ITEMEVENT_26, 1 =  dreamland D2GAME_ITEMEVENT_26 (not implemented)	0	0
+47	0 = Vanilla ITEMEVENT_SlowGolem, 1 =  dreamland ITEMEVENT_SlowGolem	1	0
+48	0 = Vanilla ITEMEVENT_LifeAfterKill, 1 =  dreamland ITEMEVENT_LifeAfterKill	1	0
+49	0 = Vanilla ITEMEVENT_SlainMonsterRestInPeace, 1 =  dreamland ITEMEVENT_SlainMonsterRestInPeace	1	0
+50	0 = Vanilla ITEMEVENT_CTCOverhead, 1 =  dreamland ITEMEVENT_CTCOverhead	1	0
+51	0 = Vanilla ITEMEVENT_Revive, 1 =  dreamland ITEMEVENT_Revive	1	0
+52	0 = Vanilla ITEMEVENT_Reanimate, 1 =  dreamland ITEMEVENT_Reanimate (currently bugged)	0	0

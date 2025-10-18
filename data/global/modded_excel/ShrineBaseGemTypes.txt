@@ -1,0 +1,7 @@
+hcIdx	itemCode	*Gem	*Eol
+0	gcw	Chipped Diamond	0
+1	gcr	Chipped Ruby	0
+2	gcg	Chipped Emerald	0
+3	gcb	Chipped Sapphire	0
+4	gcy	Chipped Topaz	0
+5	gcv	Chipped Amethyst	0

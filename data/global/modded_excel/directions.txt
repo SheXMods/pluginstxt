@@ -1,0 +1,6 @@
+name	*eol
+East	0
+South	0
+West	0
+North	0
+-1	0

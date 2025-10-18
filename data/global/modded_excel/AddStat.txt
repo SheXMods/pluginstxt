@@ -1,0 +1,4 @@
+hcIdx	itemcode	enabled	softcore	hardcore	chance	sound	modcode1	modparam1	modmin1	modmax1	modcode2	modparam2	modmin2	modmax2	modcode3	modparam3	modmin3	modmax3	modcode4	modparam4	modmin4	modmax4	modcode5	modparam5	modmin5	modmax5	eol
+0	cs6		1		1024		dmg%		5	15																	0
+1	cs6	1	1		1024	2443	levelreq		2	2																	0
+2	cs6	1	1		1024	2443	levelreq		2	2																	0
